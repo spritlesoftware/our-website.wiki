@@ -1,6 +1,6 @@
 1. * 404.html ✅ 
-1. * about_us.html
-1. * ai-ml-application-development-services.html
+1. * about_us.html ✅ 
+1. * ai-ml-application-development-services.html ✅ 
 1. * apps (Balaji)
 1. * atlassian-domain-verification.html
 1. * beerboard.html
