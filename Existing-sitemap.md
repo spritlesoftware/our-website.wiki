@@ -1,12 +1,12 @@
 1. * 404.html ✅ 
 1. * about_us.html ✅ 
 1. * ai-ml-application-development-services.html ✅ 
-1. * apps (Balaji)
-1. * atlassian-domain-verification.html
-1. * beerboard.html✅ -->(Just add page only)
+1. * apps (Balaji) ✅
+1. * atlassian-domain-verification.html ✅
+1. * beerboard.html✅ 
 1. * blogs (Balaji)
-1. * career.html✅ 
-1. * casestudies (lm.html  reach.html )
+1. * career.html ✅ 
+1. * casestudies (lm.html  reach.html ) ✅
 1. * chargebee_rails.html✅ -->(Just add page only)
 1. * company (culture -> spritexchange-sessions.html)
 1. * consulting_service.html✅ -->(Just add page only)
